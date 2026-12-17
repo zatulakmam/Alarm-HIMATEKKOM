@@ -1,0 +1,6 @@
+{
+  "name": "HIMATEKKOM Timer",
+  "description": "Website timer, sesi fokus, alarm, stopwatch, dan jam dunia bertema HIMATEKKOM dengan latar belakang siluet logo HIMATEKKOM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
